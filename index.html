@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Midnight Notes - Secret Diary</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Amatic+SC:wght@700&family=Caveat:wght@400;600;700&family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Courgette&family=Dancing+Script:wght@400;600;700&family=Gloria+Hallelujah&family=Great+Vibes&family=Indie+Flower&family=Kalam:wght@300;400;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Marck+Script&family=Merriweather:ital,wght@0,400;1,400&family=Patrick+Hand&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Sacramento&family=Shadows+Into+Light&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HOME SCREEN -->
+  <section id="homeScreen" class="home-screen">
+    <header class="brand">
+      <div class="brand-icon">✨</div>
+      <h1>Midnight Notes</h1>
+      <p>- Secret Diary -</p>
+    </header>
+
+    <button id="aboutButton" class="about-button">For You 💌</button>
+
+    <!-- FOR YOU / ABOUT MODAL -->
+    <div id="aboutPanel" class="about-panel hidden">
+      <div class="about-heading">
+        <h2>For You & About Me</h2>
+        <button id="closeAbout">×</button>
+      </div>
+      <div class="about-content">
+        <p class="gift-note">
+          A private, ad-free secret diary crafted specially for you. Turn on the desk lamp, unlock the cover, and keep your memories safe forever.
+        </p>
+
+        <div class="about-divider"></div>
+        <h3>By</h3>
+        <p class="about-name">Sreenanda M Anil</p>
+        <p class="contact-line">📞 9447429410</p>
+        <p class="contact-line">✉️ sreenandamanil@gmail.com</p>
+
+        <div class="about-divider"></div>
+        <h3>Education</h3>
+        <ul class="edu-list">
+          <li>Government High School, Adimaly</li>
+          <li>SNDP HSS, Adimaly</li>
+          <li>SAS SNDP Yogam College, Konni</li>
+        </ul>
+
+        <div class="about-divider"></div>
+        <h3>Location</h3>
+        <p class="contact-line">📍 Idukki District, Kerala - 685561</p>
+      </div>
+      <p class="about-footer">Made with love & creativity 💙</p>
+    </div>
+
+    <div class="stage-area">
+      <!-- REALISTIC DESK LAMP -->
+      <div class="lamp-area">
+        <div id="lamp" class="lamp">
+          <div class="lamp-finial"></div>
+          <div class="lamp-shade">
+            <div class="shade-rib left"></div>
+            <div class="shade-rib right"></div>
+            <div class="shade-inner-glow"></div>
+          </div>
+          <div class="pull-chain" id="pullChain" title="Pull chain">
+            <span class="chain-line"></span>
+            <span class="chain-bead"></span>
+          </div>
+          <div class="lamp-neck"></div>
+          <div class="lamp-column"></div>
+          <div class="lamp-base-top"></div>
+          <div class="lamp-base"></div>
+          <div class="lamp-ambient-light"></div>
+        </div>
+
+        <button id="lampSwitch" class="lamp-button">
+          <span id="lampIcon">💡</span> Turn ON the lamp
+        </button>
+      </div>
+
+      <!-- BIG LOCKED DIARY -->
+      <div id="lockedDiary" class="locked-diary">
+        <div class="locked-cover">
+          <div class="cover-overlay"></div>
+          <div class="cover-floral top-floral">🌸</div>
+          <div class="cover-title">
+            <h2>Midnight<br>Notes</h2>
+            <p>- SECRET DIARY -</p>
+          </div>
+          <div class="cover-floral bottom-floral">🌿</div>
+          <p class="cover-tagline">Write... Dream... Remember...</p>
+          <div class="cover-strap">
+            <div class="cover-lock">
+              <span id="lockIcon">🔒</span>
+            </div>
+          </div>
+        </div>
+        <div id="magicKey" class="magic-key">🗝️</div>
+        <button id="unlockButton" class="unlock-button">
+          Unlock your diary
+        </button>
+      </div>
+    </div>
+
+    <p class="home-quote">
+      "Some thoughts are meant to stay a secret..."
+    </p>
+  </section>
+
+  <!-- DIARY SCREEN -->
+  <section id="diaryScreen" class="diary-screen hidden">
+    <header class="diary-header">
+      <div class="small-brand">
+        Midnight Notes
+        <span>- Secret Diary -</span>
+      </div>
+      <div class="safe-label">🔒 Stored Safely on Your Device</div>
+      <button id="closeDiary" class="close-button" title="Close diary & turn off lamp">
+        ✕
+      </button>
+    </header>
+
+    <!-- UPPER INK TOOLBAR -->
+    <div id="inkToolbar" class="toolbar hidden">
+      <label>
+        Font Style
+        <select id="fontFamily">
+          <option value="'Caveat', cursive">Caveat (Handwriting)</option>
+          <option value="'Dancing Script', cursive">Dancing Script</option>
+          <option value="'Great Vibes', cursive">Great Vibes (Calligraphy)</option>
+          <option value="'Sacramento', cursive">Sacramento</option>
+          <option value="'Alex Brush', cursive">Alex Brush</option>
+          <option value="'Kalam', cursive">Kalam (Casual Pen)</option>
+          <option value="'Patrick Hand', cursive">Patrick Hand</option>
+          <option value="'Indie Flower', cursive">Indie Flower</option>
+          <option value="'Shadows Into Light', cursive">Shadows Into Light</option>
+          <option value="'Courgette', cursive">Courgette</option>
+          <option value="'Marck Script', cursive">Marck Script</option>
+          <option value="'Gloria Hallelujah', cursive">Gloria Hallelujah</option>
+          <option value="'Amatic SC', cursive">Amatic SC</option>
+          <option value="'Playfair Display', serif">Playfair Display</option>
+          <option value="'Cormorant Garamond', serif">Cormorant Garamond</option>
+          <option value="'Cinzel', serif">Cinzel (Royal)</option>
+          <option value="'Lora', serif">Lora</option>
+          <option value="'Merriweather', serif">Merriweather</option>
+        </select>
+      </label>
+
+      <label>
+        Size
+        <select id="fontSize">
+          <option value="14px">14</option>
+          <option value="16px">16</option>
+          <option value="18px">18</option>
+          <option value="22px" selected>22</option>
+          <option value="26px">26</option>
+          <option value="30px">30</option>
+          <option value="36px">36</option>
+          <option value="42px">42</option>
+        </select>
+      </label>
+
+      <label>
+        Ink Colour
+        <input type="color" id="fontColor" value="#172b57">
+      </label>
+
+      <div class="tool-buttons">
+        <button data-command="bold" title="Bold"><b>B</b></button>
+        <button data-command="italic" title="Italic"><i>I</i></button>
+        <button data-command="underline" title="Underline"><u>U</u></button>
+        <button data-command="strikeThrough" title="Strikethrough"><s>S</s></button>
+      </div>
+
+      <div class="tool-buttons">
+        <button data-command="justifyLeft" title="Align Left">⬅</button>
+        <button data-command="justifyCenter" title="Align Center">⬌</button>
+        <button data-command="justifyRight" title="Align Right">➡</button>
+      </div>
+
+      <label>
+        Spacing
+        <select id="lineSpacing">
+          <option value="1.2">1.2</option>
+          <option value="1.5" selected>1.5</option>
+          <option value="1.8">1.8</option>
+          <option value="2.2">2.2</option>
+        </select>
+      </label>
+
+      <div class="tool-buttons">
+        <button id="undoButton" title="Undo">↩</button>
+        <button id="redoButton" title="Redo">↪</button>
+      </div>
+      <button id="closeToolbar" title="Close Ink Settings">×</button>
+    </div>
+
+    <!-- ZOOMED FULL DIARY PAGE -->
+    <main class="book-container">
+      <div id="paperPage" class="paper-page paper-style-1" data-lines="none" data-border="double">
+        <div class="page-border">
+          <div class="page-top">
+            <span>✨ Midnight Notes</span>
+            <label class="date-editor" title="Click to change date">
+               <input type="text" id="pageDateInput" class="page-date-input">
+            </label>
+          </div>
+
+          <!-- VIEW 1: PAGE 01 (INDEX PAGE) -->
+          <div id="indexPageView" class="index-page-view">
+            <h2 class="index-main-title">~ My Diary Index ~</h2>
+            <p class="index-subtitle">All your chapters and memories in one place</p>
+
+            <div class="index-add-bar">
+              <input type="text" id="newIndexTitle" placeholder="Add a new chapter or page title...">
+              <button id="addIndexEntryBtn">+ Add Page</button>
+            </div>
+
+            <div id="indexList" class="index-list"></div>
+          </div>
+
+          <!-- VIEW 2: PAGE 02+ (WRITING PAGE) -->
+          <div id="writingPageView" class="writing-page-view hidden">
+            <input
+              type="text"
+              id="entryTitle"
+              class="entry-title"
+              placeholder="Give this page a title..."
+            >
+
+            <div
+              id="writingArea"
+              class="writing-area"
+              contenteditable="true"
+              spellcheck="true"
+              data-placeholder="Dear Diary..."
+            ></div>
+          </div>
+
+          <div class="page-number" id="pageNumber">
+            Page 01 / 02 (Index)
+          </div>
+        </div>
+      </div>
+    </main>
+<!-- RIGHT SIDE CONTROLS: INK BOTTLE ON TOP, BUNDLE OF PAPERS UNDERNEATH -->
+    <aside class="side-controls">
+      <button id="inkButton" class="side-button" title="Ink Bottle & Font Settings">
+        <svg class="custom-icon" viewBox="0 0 64 64" width="38" height="38">
+          <!-- Feather Quill -->
+          <path d="M35 30 C42 16, 52 8, 58 6 C56 16, 48 25, 38 32 Z" fill="#f3d28f" stroke="#b58638" stroke-width="1.5"/>
+          <path d="M33 34 L55 9" stroke="#8a5e1b" stroke-width="2" stroke-linecap="round"/>
+          <!-- Glass Ink Bottle -->
+          <rect x="23" y="27" width="16" height="6" rx="2" fill="#d6ad68"/>
+          <path d="M18 33 L44 33 L48 41 L46 56 C46 58, 44 59, 42 59 L20 59 C18 59, 16 58, 16 56 L14 41 Z" fill="#102554" stroke="#7fb0ff" stroke-width="2"/>
+          <path d="M17 43 L45 43 L44 56 L18 56 Z" fill="#1e4ba8" opacity="0.85"/>
+          <path d="M21 37 L24 37 L23 53 L20 53 Z" fill="#ffffff" opacity="0.35"/>
+        </svg>
+        <small>Ink</small>
+      </button>
+
+      <button id="paperButton" class="side-button" title="Bundle of Papers Settings">
+        <svg class="custom-icon" viewBox="0 0 64 64" width="38" height="38">
+          <!-- Stacked Bundle of Old Papers -->
+          <polygon points="10,44 34,34 56,43 32,55" fill="#bfa174" stroke="#7d6138" stroke-width="1.5"/>
+          <polygon points="10,38 34,28 56,37 32,49" fill="#d9be93" stroke="#7d6138" stroke-width="1.5"/>
+          <polygon points="10,32 34,22 56,31 32,43" fill="#ebd5b0" stroke="#7d6138" stroke-width="1.5"/>
+          <polygon points="10,26 34,16 56,25 32,37" fill="#fff3dc" stroke="#8c6d42" stroke-width="1.5"/>
+          <!-- Ruled lines on top sheet -->
+          <line x1="22" y1="25" x2="42" y2="21" stroke="#b39871" stroke-width="1.2"/>
+          <line x1="25" y1="29" x2="45" y2="25" stroke="#b39871" stroke-width="1.2"/>
+          <!-- Twine ribbon tying the bundle -->
+          <path d="M21 21 L43 31 L43 49" fill="none" stroke="#a64b2a" stroke-width="2.2"/>
+        </svg>
+        <small>Papers</small>
+      </button>
+    </aside>
+
+    <!-- PAPER BUNDLE SETTINGS MODAL -->
+    <section id="paperPanel" class="paper-panel hidden">
+      <div class="panel-heading">
+        <h3>Paper Bundle Settings (40 Styles)</h3>
+        <button id="closePaper">×</button>
+      </div>
+
+      <div class="paper-tabs">
+        <button class="active" data-tab="styles">40 Paper Styles</button>
+        <button data-tab="colours">Custom Tint</button>
+        <button data-tab="lines">Lines</button>
+        <button data-tab="borders">Border</button>
+        <button data-tab="numbers">Page No.</button>
+      </div>
+
+      <div id="paperOptions" class="paper-options"></div>
+
+      <button id="applyPaper" class="apply-button">Done</button>
+    </section>
+
+    <!-- BOTTOM NAVIGATION -->
+    <footer class="diary-footer">
+      <button id="indexButton">📑 Go to Index (Page 1)</button>
+
+      <div class="page-navigation">
+        <button id="previousPage">◀</button>
+        <span id="footerPage">01 / 02</span>
+        <button id="nextPage">▶</button>
+      </div>
+
+      <button id="newPageButton" class="new-page">
+        + New Writing Page
+      </button>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+    
